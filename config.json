@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "last_updated": "2026-02-09",
+
+  "missions": [
+    {
+      "id": "daily_play_3",
+      "title": "العب 3 مباريات",
+      "emoji": "🎮",
+      "type": "games_played",
+      "target": 3,
+      "reward_coins": 300,
+      "reward_trophies": 5,
+      "active": true
+    },
+    {
+      "id": "daily_win_2",
+      "title": "فز بمباراتين",
+      "emoji": "🏆",
+      "type": "games_won",
+      "target": 2,
+      "reward_coins": 500,
+      "reward_trophies": 10,
+      "active": true
+    },
+    {
+      "id": "daily_streak_3",
+      "title": "سلسلة 3 انتصارات",
+      "emoji": "🔥",
+      "type": "win_streak",
+      "target": 3,
+      "reward_coins": 800,
+      "reward_trophies": 15,
+      "active": true
+    }
+  ],
+
+  "announcements": [
+    {
+      "id": "ann_001",
+      "title": "مرحباً بك في دوز ماستر! 🎉",
+      "message": "استمتع باللعب واربح القطع الذهبية!",
+      "type": "info",
+      "active": true,
+      "start_date": "2026-01-01",
+      "end_date": "2027-12-31"
+    }
+  ],
+
+  "events": [
+    {
+      "id": "evt_ramadan_2026",
+      "title": "حدث رمضان الكريم 🌙",
+      "description": "مكافآت مضاعفة طوال الشهر!",
+      "emoji": "🌙",
+      "coin_multiplier": 2.0,
+      "xp_multiplier": 1.5,
+      "bonus_missions": [],
+      "active": false,
+      "start_date": "2026-02-17",
+      "end_date": "2026-03-19"
+    }
+  ],
+
+  "shop_offers": [],
+
+  "maintenance": {
+    "active": false,
+    "message": "اللعبة تحت الصيانة 🔧"
+  },
+
+  "force_update": {
+    "active": false,
+    "min_version": "1.0.0",
+    "message": "يرجى تحديث اللعبة"
+  }
+}
